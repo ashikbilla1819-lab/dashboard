@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="jsPDF.min.js"></script>
+</head>
+<body>
+
+<div class="navbar">
+  <h3>Attendance Dashboard</h3>
+  <button onclick="logout()">Logout</button>
+</div>
+
+<div class="container">
+
+  <!-- Add Employee -->
+  <div class="card">
+    <h3>Add Employee</h3>
+    <input id="emp_id" placeholder="Employee ID">
+    <input id="name" placeholder="Name">
+    <input id="father" placeholder="Father's Name">
+    <input id="mother" placeholder="Mother's Name">
+    <input id="phone" placeholder="Phone">
+    <input id="address" placeholder="Address">
+    <button onclick="addEmployee()">Add Employee</button>
+  </div>
+
+  <!-- All Employees -->
+  <div class="card">
+    <h3>All Employees</h3>
+    <button onclick="showAllEmployees()">Show All Employees</button>
+    <div id="allEmployees" style="margin-top:10px; max-height:400px; overflow-y:auto;"></div>
+  </div>
+
+  <!-- Attendance -->
+  <div class="card">
+    <h3>Mark Attendance</h3>
+    <input type="date" id="date" onchange="showAttendance()">
+    <div class="attendance-lists">
+      <div class="present-box">
+        <h4>Present</h4>
+        <ul id="presentList"></ul>
+      </div>
+      <div class="absent-box">
+        <h4>Absent</h4>
+        <ul id="absentList"></ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export -->
+  <div class="card">
+    <h3>Reports</h3>
+    <button onclick="exportExcel()">Export Excel</button>
+    <button onclick="exportPDF()">Export PDF</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

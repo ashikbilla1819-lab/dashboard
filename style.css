@@ -1,0 +1,18 @@
+body { font-family: Arial; background:#f4f6f8; margin:0; }
+.center { display:flex; justify-content:center; align-items:center; height:100vh; }
+.login-box { background:white; padding:30px; width:300px; border-radius:10px; box-shadow:0 0 10px #ccc; }
+input, button { width:100%; margin:5px 0; padding:10px; border-radius:5px; border:1px solid #ccc; }
+button { background:#2c3e50; color:white; cursor:pointer; }
+button:hover { background:#34495e; }
+
+.navbar { background:#2c3e50; color:white; padding:15px; display:flex; justify-content:space-between; align-items:center; }
+.container { padding:15px; display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:15px; }
+.card { background:white; padding:15px; border-radius:10px; box-shadow:0 0 10px #ccc; }
+
+.attendance-lists { display:flex; justify-content:space-between; gap:10px; margin-top:10px; }
+.present-box { width:48%; background:#d4edda; padding:10px; border-radius:5px; }
+.absent-box { width:48%; background:#f8d7da; padding:10px; border-radius:5px; }
+
+ul { list-style:none; padding:0; max-height:200px; overflow-y:auto; }
+li { padding:5px; cursor:pointer; border-bottom:1px solid #ccc; }
+li:hover { background:#eee; }
